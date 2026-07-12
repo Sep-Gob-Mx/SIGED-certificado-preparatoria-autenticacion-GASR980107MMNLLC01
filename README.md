@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GASR980107MMNLLC01
+GASR980107MMNLLC01
